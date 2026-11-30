@@ -9,7 +9,7 @@
 
 **Building now**
 - [FHIR over MCP](https://github.com/djwirz/fhir-over-mcp): a read-only, patient-scoped MCP server over synthetic FHIR data, with an eval suite that checks every claim; its patients come from synthetic-cohort
-- [synthetic-cohort](https://github.com/djwirz/synthetic-cohort): one byte-reproducible set of synthetic patients and made-up coverage, for FHIR over MCP and Coverage Check share
+- [synthetic-cohort](https://github.com/djwirz/synthetic-cohort): one byte-reproducible set of synthetic patients and made-up coverage, for FHIR over MCP and Coverage Check to share
 - [holdfast-ex](https://github.com/djwirz/holdfast-ex): Holdfast's problem solved again in Elixir/OTP
 
 **How I work:** spec first, one thin slice per PR, tests in CI, decisions written down. [More](https://djwirz.withered-smoke-b9b4.workers.dev/how-i-build/)

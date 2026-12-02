@@ -3,13 +3,13 @@
 **What I've shipped**
 - [Holdfast](https://holdfast-production-ba968615.up.railway.app): real-time auctions where a bid counts only once a Stripe test-mode hold covers it · [code](https://github.com/djwirz/holdfast)
 - [Token Keeper](https://djwirz.withered-smoke-b9b4.workers.dev/work/token-keeper/): keeps third-party account connections alive: OAuth tokens refreshed and re-verified on a schedule, state reported through one signed webhook · [code](https://github.com/djwirz/token-keeper)
+- [FHIR over MCP](https://djwirz.withered-smoke-b9b4.workers.dev/work/fhir-over-mcp/): a read-only, patient-scoped MCP server over synthetic FHIR data, with an eval suite that checks every claim in an agent's structured answer · [code](https://github.com/djwirz/fhir-over-mcp)
+- [holdfast-ex](https://holdfast-ex-production.up.railway.app): Holdfast's problem solved again in Elixir/OTP: one process per auction, an append-only event log, holds derived from state · [code](https://github.com/djwirz/holdfast-ex)
 - [Coverage Check](https://djwirz.withered-smoke-b9b4.workers.dev/work/coverage-check/): bulk insurance eligibility checks against a rate-limited, unreliable mock payer, with FHIR results, on Kubernetes · [code](https://github.com/djwirz/coverage-check)
 - [bid-storm](https://bid-storm.pages.dev): a Go load generator that records every stage of a storm of auction bids, then checks the recording · [code](https://github.com/djwirz/bid-storm)
 
 **Building now**
-- [FHIR over MCP](https://github.com/djwirz/fhir-over-mcp): a read-only, patient-scoped MCP server over synthetic FHIR data, with an eval suite that checks every claim; its patients come from synthetic-cohort
 - [synthetic-cohort](https://github.com/djwirz/synthetic-cohort): one byte-reproducible set of synthetic patients and made-up coverage, for FHIR over MCP and Coverage Check to share
-- [holdfast-ex](https://github.com/djwirz/holdfast-ex): Holdfast's problem solved again in Elixir/OTP
 
 **On the workbench** (side projects, [more](https://djwirz.withered-smoke-b9b4.workers.dev/workbench/))
 - [Crapless](https://crapless.onrender.com): a crapless craps table to share with friends by link, play money only · [code](https://github.com/djwirz/crapless)

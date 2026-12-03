@@ -14,4 +14,4 @@
 
 **How I work:** spec first, one thin slice per PR, tests in CI, decisions written down. [More](https://djwirz.withered-smoke-b9b4.workers.dev/how-i-build/)
 
-**Find me:** [Portfolio](https://djwirz.withered-smoke-b9b4.workers.dev) · [LinkedIn](https://www.linkedin.com/in/djwirz)
+**Find me:** Eau Claire, WI · remote · djwirz@gmail.com · [Portfolio](https://djwirz.withered-smoke-b9b4.workers.dev) · [Résumé](https://djwirz.withered-smoke-b9b4.workers.dev/resume/) · [LinkedIn](https://www.linkedin.com/in/djwirz)

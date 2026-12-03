@@ -7,9 +7,7 @@
 - [holdfast-ex](https://holdfast-ex-production.up.railway.app): Holdfast's problem solved again in Elixir/OTP: one process per auction, an append-only event log, holds derived from state · [code](https://github.com/djwirz/holdfast-ex)
 - [Coverage Check](https://djwirz.withered-smoke-b9b4.workers.dev/work/coverage-check/): bulk insurance eligibility checks against a rate-limited, unreliable mock payer, with FHIR results, on Kubernetes · [code](https://github.com/djwirz/coverage-check)
 - [bid-storm](https://bid-storm.pages.dev): a Go load generator that records every stage of a storm of auction bids, then checks the recording · [code](https://github.com/djwirz/bid-storm)
-
-**Building now**
-- [synthetic-cohort](https://github.com/djwirz/synthetic-cohort): one byte-reproducible set of synthetic patients and made-up coverage, for FHIR over MCP and Coverage Check to share
+- [synthetic-cohort](https://github.com/djwirz/synthetic-cohort): released as v0.2.0: one byte-reproducible set of synthetic patients and made-up coverage, for FHIR over MCP and Coverage Check to share
 
 **On the workbench** (side projects, [more](https://djwirz.withered-smoke-b9b4.workers.dev/workbench/))
 - [Crapless](https://crapless.onrender.com): a crapless craps table to share with friends by link, play money only · [code](https://github.com/djwirz/crapless)

@@ -8,9 +8,12 @@
 - [Coverage Check](https://djwirz.withered-smoke-b9b4.workers.dev/work/coverage-check/): bulk insurance eligibility checks against a rate-limited, unreliable mock payer, with FHIR results, on Kubernetes · [code](https://github.com/djwirz/coverage-check)
 - [bid-storm](https://bid-storm.pages.dev): a Go load generator that records every stage of a storm of auction bids, then checks the recording · [code](https://github.com/djwirz/bid-storm)
 - [synthetic-cohort](https://github.com/djwirz/synthetic-cohort): one byte-reproducible set of synthetic patients and made-up coverage, for FHIR over MCP and Coverage Check to share (data, not a service; released as v0.2.0)
+- [late-sync](https://djwirz.withered-smoke-b9b4.workers.dev/work/late-sync/): turns synthetic inhaler sensor data that arrives late, out of order or twice into adherence that says how sure it is · [code](https://github.com/djwirz/late-sync)
+- [Respiratory view](https://djwirz.withered-smoke-b9b4.workers.dev/work/respiratory-view/): a SMART on FHIR app showing inhaler use, with confirmed, provisional and not-known days drawn differently, and an AI summary measured by evals · [code](https://github.com/djwirz/respiratory-view)
 
 **On the workbench** (side projects, [more](https://djwirz.withered-smoke-b9b4.workers.dev/workbench/))
 - [Crapless](https://crapless.onrender.com): a crapless craps table to share with friends by link, play money only · [code](https://github.com/djwirz/crapless)
+- [moonclock](https://djwirz.github.io/moonclock/): a browser simulator of a wall clock with a glowing moon and a 24-hour sunrise and sunset dial; the physical clock isn't started · [code](https://github.com/djwirz/moonclock)
 
 **How I work:** spec first, one thin slice per PR, tests in CI, decisions written down. [More](https://djwirz.withered-smoke-b9b4.workers.dev/how-i-build/)
 
